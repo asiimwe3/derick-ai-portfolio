@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://asiimwe3.github.io/derick-ai-portfolio/sitemap.xml
+
+# IndexNow key: /39d01346b1504b69b6034291e11a0a5c.txt
